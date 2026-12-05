@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+.kube/
+kubeconfig
+.aws/
+
+# Large datasets
+*.csv
+*.zip
+*.tar
+*.tar.gz
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
