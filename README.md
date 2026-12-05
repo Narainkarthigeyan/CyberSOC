@@ -31,19 +31,19 @@ providing infrastructure and application monitoring.
 
 ### CyberSOC Dashboard
 
-![CyberSOC Dashboard](screenshots/CyberSOC Homepage.png)
+![CyberSOC Dashboard](screenshots/CyberSOC_Homepage.png)
 
 ### Machine Learning Threat Prediction
 
-![ML Prediction](screenshots/ML Prediction.png)
+![ML Prediction](screenshots/ML_Prediction.png)
 
 ### Security Assistant
 
-![AI Security Assistant](screenshots/AI Assistant.png)
+![AI Security Assistant](screenshots/AI_Assistant.png)
 
 ### Security Threat Analysis
 
-![Threat Analysis](screenshots/Log Analysis.png)
+![Threat Analysis](screenshots/Log_Analysis.png)
 
 
 ## Key Features
