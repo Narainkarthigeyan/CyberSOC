@@ -1,0 +1,25 @@
+# CyberSOC Kubernetes Deployment
+# Reconstructed from the documented AWS EC2 deployment.
+# Not an original exported cluster manifest.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cyber-threat-app
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cyber-threat-app
+  template:
+    metadata:
+      labels:
+        app: cyber-threat-app
+    spec:
+      containers:
+        - name: cyber-threat-ml
+          image: localhost/cyber-threat-ml:v7
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 8501

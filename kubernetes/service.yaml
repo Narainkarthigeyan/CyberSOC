@@ -1,0 +1,18 @@
+# CyberSOC Kubernetes Service
+# Reconstructed from the documented AWS EC2 deployment.
+# Not an original exported cluster manifest.
+
+apiVersion: v1
+kind: Service
+metadata:
+  name: cyber-threat-service
+  namespace: default
+spec:
+  type: NodePort
+  selector:
+    app: cyber-threat-app
+  ports:
+    - protocol: TCP
+      port: 8501
+      targetPort: 8501
+      nodePort: 32683
